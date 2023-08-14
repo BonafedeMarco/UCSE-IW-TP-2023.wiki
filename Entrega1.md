@@ -1,8 +1,7 @@
 # Justificación del Proyecto:
-El sitio web estará destinado a conectar solicitantes con donantes de sangre. Permitirá que un usuario publique una solicitud de donantes de sangre y que otros usuarios puedan anotarse a donar.
-Además, cada usuario podrá generar su perfil con datos personales como ubicación, tipo y factor de sangre, edad, etc.
-
-Visualizar requisitos para ser donante.
+El sitio web estará destinado a conectar solicitantes con donantes de sangre. Permitirá que un usuario publique una solicitud de donación de sangre y que otros usuarios puedan anotarse a donar.
+Además, cada usuario podrá generar su perfil con datos personales como ubicación, grupo y factor Rh de sangre, edad, etc.
+Habrá una sección informativa con los requisitos para donar y el detalle de compatibilidad entre grupos y factores.
 Registrar las donaciones realizadas
 Sacar turno en lugares donde extraen sangre.
 Enviar notificaciones a los usuarios que "matcheen" con una búsqueda puntual.
