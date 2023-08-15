@@ -1,4 +1,4 @@
-# Justificación del Proyecto:
+# Justificación del Proyecto
 El sitio web estará destinado a conectar solicitantes con donantes de sangre. Permitirá que un usuario publique una solicitud de donación de sangre y que otros usuarios puedan anotarse a donar.
 Otras funcionalidades propuestas son:
 * Cada usuario podrá generar su perfil con datos personales como ubicación, grupo y factor Rh de sangre, edad, etc.
@@ -8,7 +8,7 @@ Otras funcionalidades propuestas son:
 * Listado con lugares donde se pueden donar sangre.
 
 
-# Análisis competitivo:
+# Análisis competitivo
 
 ## Alternativas online
 ### Instagram
@@ -20,7 +20,7 @@ Desventajas
 * No es un sitio específico para solicitar donantes de sangre. La solicitud puede perderse entre la cantidad de publicaciones/historias que existen.
 * Únicamente resuelve la temática de propagar que se necesitan donantes de sangre. No permite la postulación de donantes ni la búsqueda directa de los mismos.
 
-### Chats/Grupos de WhatsApp:
+### Chats/Grupos de WhatsApp
 Ventajas
 
 Desventajas
@@ -49,8 +49,8 @@ Ventajas
 
 Desventajas
 
-# Identificación de usuarios:
-## Clases de usuarios: 
-## Perfiles de usuarios:
+# Identificación de usuarios
+## Clases de usuarios
+## Perfiles de usuarios
 
-# Escenarios de uso:
+# Escenarios de uso
