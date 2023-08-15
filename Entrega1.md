@@ -34,10 +34,20 @@ Desventajas
 * Disponible únicamente en Colombia y México.
 
 ## Alternativas offline
-### Boca en boca
-- Presencial en clínicas/hospitales/centros de donación de sangre
-- Radio
-- Diario
+### Presencial en clínicas/hospitales/centros de donación de sangre
+Ventajas
+
+Desventajas
+
+### Radio
+Ventajas
+
+Desventajas
+
+### Diario
+Ventajas
+
+Desventajas
 
 # Identificación de usuarios:
 ## Clases de usuarios: 
