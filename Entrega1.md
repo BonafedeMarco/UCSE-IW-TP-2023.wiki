@@ -7,9 +7,7 @@ Otras funcionalidades propuestas son:
 * Cada usuario podrá registrar las donaciones que realizó. Esta información puede usarse a modo de historial y a favor del envío de notificaciones/mails: por ejemplo, si una persona registró que realizó una donación el 10/08/2023, no será incluido en el envío de solicitudes durante las siguientes 8 semanas (ya que este es el tiempo que hay que esperar para poder volver a donar).
 * Listado con lugares donde se pueden donar sangre.
 
-
 # Análisis competitivo
-
 ## Alternativas online
 ### Instagram
 Ventajas
@@ -19,7 +17,6 @@ Ventajas
 Desventajas
 * Al no ser un sitio específico de donantes de sangre, la publicación/historia puede perderse entre las demás.
 * Únicamente resuelve el punto de propagar que se necesitan donantes de sangre. No permite la postulación de donantes ni la búsqueda directa de los mismos.
-
 
 ### Chats/Grupos de WhatsApp
 Ventajas
@@ -38,7 +35,6 @@ Ventajas
 Desventajas
 * Disponible únicamente en Colombia y México.
 
-
 ## Alternativas offline
 ### De boca en boca
 Ventajas
@@ -48,7 +44,6 @@ Desventajas
 * No tiene un alcance masivo.
 * Carece de la velocidad de difusión necesaria en casos de urgencias.
 
-
 ### Presencial en clínicas/hospitales/centros de donación de sangre
 Ventajas
 * Donde se encuentre el pedido, seguramente sea el lugar donde se puede donar.
@@ -56,14 +51,12 @@ Ventajas
 Desventajas
 * Únicamente lo verán quienes se encuentren en el lugar.
 
-
 ### Radio / Diarios locales
 Ventajas
 * Gran alcance a un público cercano
 
 Desventajas
 * Comunicación unidireccional
-
 
 # Identificación de usuarios
 ## Clases de usuarios
@@ -79,7 +72,6 @@ Desventajas
 * Lorena, una contadora pública de 50 años, se debe enfrentar a una cirugía y la misma demanda una necesidad de sangre. Sin embargo, debido a su tipo de sangre poco común (O-), sus familiares no pueden ser donantes compatibles.
 
 * Juan, un mecánico de 32 años, lucha contra la anemia ocasionada por una alimentación deficiente. La situación lo lleva a requerir una transfusión de sangre como parte de su tratamiento médico.
-
 
 # Escenarios de uso
 * Un individuo con una condición médica que requiere transfusión de sangre utiliza nuestro sitio web para comunicar su necesidad. En el sitio, proporciona información detallada que facilita el proceso de donación, incluyendo su tipo de factor sanguíneo, ubicación y horarios disponibles, entre otros. Cuando un usuario registrado recibe una notificación que indica que existe una persona compatible con sus características que necesita sangre, se dirige al lugar especificado y contribuye a la donación.
