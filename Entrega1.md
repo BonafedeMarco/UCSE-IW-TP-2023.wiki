@@ -25,6 +25,7 @@ Ventajas
 
 Desventajas
 * La cantidad de personas a las que puede llegar la solicitud es más limitada.
+* El mensaje con la solicitud de donantes puede no tener toda la información necesaria.
 
 ### Blooders.org
 Ventajas
@@ -49,14 +50,16 @@ Ventajas
 * Donde se encuentre el pedido, seguramente sea el lugar donde se puede donar.
 
 Desventajas
-* Únicamente lo verán quienes se encuentren en el lugar.
+* Únicamente se enterarán del pedido quienes se encuentren en el lugar y vean la solicitud.
 
 ### Radio / Diarios locales
 Ventajas
-* Gran alcance a un público cercano
+* Entre las alternativas offline, es la que más público alcanzaría.
+* Permite llegar a público de la zona/ubicación en la que se requieren donantes de sangre.
 
 Desventajas
 * Comunicación unidireccional
+* No es un medio de comunicación tan masivo hoy en día.
 
 # Identificación de usuarios
 ## Clases de usuarios
@@ -70,8 +73,6 @@ Desventajas
 * Miguel, 18 años, cartero, goza de una salud excelente. Inspirado por el deseo de contribuir a su comunidad, decide registrarse como posible donante de sangre en un sitio destinado a tales fines.
 
 * Lorena, una contadora pública de 50 años, se debe enfrentar a una cirugía y la misma demanda una necesidad de sangre. Sin embargo, debido a su tipo de sangre poco común (O-), sus familiares no pueden ser donantes compatibles.
-
-* Juan, un mecánico de 32 años, lucha contra la anemia ocasionada por una alimentación deficiente. La situación lo lleva a requerir una transfusión de sangre como parte de su tratamiento médico.
 
 # Escenarios de uso
 * Un individuo con una condición médica que requiere transfusión de sangre utiliza nuestro sitio web para comunicar su necesidad. En el sitio, proporciona información detallada que facilita el proceso de donación, incluyendo su tipo de factor sanguíneo, ubicación y horarios disponibles, entre otros. Cuando un usuario registrado recibe una notificación que indica que existe una persona compatible con sus características que necesita sangre, se dirige al lugar especificado y contribuye a la donación.
