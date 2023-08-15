@@ -13,44 +13,77 @@ Otras funcionalidades propuestas son:
 ## Alternativas online
 ### Instagram
 Ventajas
-* Masividad de las redes sociales
-* Se puede compartir la publicación a usuarios especializados para que compartan y llegue a más gente.
+* Al ser una de las redes sociales más utilizadas, permite llegar a una gran cantidad de personas.
+* Se puede ampliar la búsqueda compartiendo la publicación/historia con otros usuarios que realicen lo mismo. De esta manera el radio de llegada no se limita únicamente a los seguidores del solicitante.
 
 Desventajas
-* No es un sitio específico para solicitar donantes de sangre. La solicitud puede perderse entre la cantidad de publicaciones/historias que existen.
-* Únicamente resuelve la temática de propagar que se necesitan donantes de sangre. No permite la postulación de donantes ni la búsqueda directa de los mismos.
+* Al no ser un sitio específico de donantes de sangre, la publicación/historia puede perderse entre las demás.
+* Únicamente resuelve el punto de propagar que se necesitan donantes de sangre. No permite la postulación de donantes ni la búsqueda directa de los mismos.
+
 
 ### Chats/Grupos de WhatsApp
 Ventajas
+* Facilidad de uso.
+* Rápida difusión.
 
 Desventajas
-* Cantidad de público de llegada limitado.
+* La cantidad de personas a las que puede llegar la solicitud es más limitada.
 
 ### Blooders.org
 Ventajas
 * Sitio específico para la solicitud de donantes de sangre.
+* Es un sitio con mucha trayectoria y es conocido por mucha gente.
+* Contiene mucha información sobre donación de sangre.
 
 Desventajas
 * Disponible únicamente en Colombia y México.
 
+
 ## Alternativas offline
+### De boca en boca
+Ventajas
+* Expande la necesidad a familiares y amigos, quienes son los más propensos a donar. 
+
+Desventajas
+* No tiene un alcance masivo.
+* Carece de la velocidad de difusión necesaria en casos de urgencias.
+
+
 ### Presencial en clínicas/hospitales/centros de donación de sangre
 Ventajas
+* Donde se encuentre el pedido, seguramente sea el lugar donde se puede donar.
 
 Desventajas
+* Únicamente lo verán quienes se encuentren en el lugar.
 
-### Radio
+
+### Radio / Diarios locales
 Ventajas
+* Gran alcance a un público cercano
 
 Desventajas
+* Comunicación unidireccional
 
-### Diario
-Ventajas
-
-Desventajas
 
 # Identificación de usuarios
 ## Clases de usuarios
+* Donantes: los donantes son personas que brindan su apoyo de manera desinteresada, demostrando solidaridad con su comunidad. Comprenden la importancia de donar sangre para el fin del bienestar colectivo y están conscientes de que alguien cercano a ellos podría necesitarla en algún momento.
+
+* Receptores de transfusiones: estas personas enfrentan condiciones médicas que demandan la recepción de sangre donada. Acuden en busca de ayuda y respaldo, conscientes de que no pueden contar con familiares ni amigos compatibles con su tipo sanguíneo. 
+
 ## Perfiles de usuarios
+* María, 20 años, estudiante, se vio involucrada en un accidente de tránsito que le dejó en la necesidad de recibir una transfusión sanguínea para su recuperación.
+
+* Miguel, 18 años, cartero, goza de una salud excelente. Inspirado por el deseo de contribuir a su comunidad, decide registrarse como posible donante de sangre en un sitio destinado a tales fines.
+
+* Lorena, una contadora pública de 50 años, se debe enfrentar a una cirugía y la misma demanda una necesidad de sangre. Sin embargo, debido a su tipo de sangre poco común (O-), sus familiares no pueden ser donantes compatibles.
+
+* Juan, un mecánico de 32 años, lucha contra la anemia ocasionada por una alimentación deficiente. La situación lo lleva a requerir una transfusión de sangre como parte de su tratamiento médico.
+
 
 # Escenarios de uso
+* Un individuo con una condición médica que requiere transfusión de sangre utiliza nuestro sitio web para comunicar su necesidad. En el sitio, proporciona información detallada que facilita el proceso de donación, incluyendo su tipo de factor sanguíneo, ubicación y horarios disponibles, entre otros. Cuando un usuario registrado recibe una notificación que indica que existe una persona compatible con sus características que necesita sangre, se dirige al lugar especificado y contribuye a la donación.
+
+* Una persona que siente la necesidad de participar activamente en su comunidad se inscribe en el sitio web y comparte su información como donante de sangre. Cuando otra persona requiere específicamente el tipo de sangre de este donante y cumple con los criterios compatibles, se lleva a cabo la donación correspondiente.
+
+* Los interesados ​​en conocer los requisitos indispensables para llevar a cabo una donación de sangre podrán acceder de manera sencilla y rápida a nuestro sitio. Aquí encontrarán información detallada sobre los criterios que deben cumplir para ser un donante elegible, incluidos aspectos como la edad, el estado de salud general, el peso mínimo, la historia médica y otros factores relevantes. Nuestra plataforma brinda  una guía completa y precisa que permite a las personas entender los pasos necesarios para contribuir a la donación de sangre y así hacer una diferencia positiva en la vida de quienes lo necesitan.
