@@ -1,3 +1,3 @@
-# Flujo de estados
+# flujo de estados de usuarios
 
-# Flujo de páginas de usuarios
+# flujo de páginas de registración y activación de usuarios
