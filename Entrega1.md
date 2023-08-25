@@ -65,18 +65,20 @@ Desventajas
 ## Clases de usuarios
 * Donantes: los donantes son personas que brindan su apoyo de manera desinteresada, demostrando solidaridad con su comunidad. Comprenden la importancia de donar sangre para el fin del bienestar colectivo y están conscientes de que alguien cercano a ellos podría necesitarla en algún momento.
 
-* Receptores de transfusiones: estas personas enfrentan condiciones médicas que demandan la recepción de sangre donada. Acuden en busca de ayuda y respaldo, conscientes de que no pueden contar con familiares ni amigos compatibles con su tipo sanguíneo. 
+* Receptores de transfusiones: estas personas enfrentan condiciones médicas que demandan la recepción de sangre donada. Acuden en busca de ayuda y respaldo, conscientes de que no pueden contar con familiares ni amigos compatibles con su tipo sanguíneo.
+
+* Administradores: personal del sitio con acceso total a la plataforma, lo cual les otorga permisos para cambiar detalles de la misma, agregar artículos de acceso público, realizar acciones administrativas sobre usuarios y remover contenido inapropiado.
 
 ## Perfiles de usuarios
-* María, 20 años, estudiante, se vio involucrada en un accidente de tránsito que le dejó en la necesidad de recibir una transfusión sanguínea para su recuperación.
+* María, 20 años, estudiante, se vio involucrada en un accidente de tránsito que le dejó en la necesidad de recibir una transfusión sanguínea para su recuperación. Tiene un conocimiento técnico promedio y utiliza el servicio desde su celular.
 
-* Miguel, 18 años, cartero, goza de una salud excelente. Inspirado por el deseo de contribuir a su comunidad, decide registrarse como posible donante de sangre en un sitio destinado a tales fines.
+* Miguel, 18 años, cartero, goza de una salud excelente. Inspirado por el deseo de contribuir a su comunidad, decide registrarse como posible donante de sangre en un sitio destinado a tales fines. Posee un conocimiento técnico considerable e ingresa principalmente al sitio web de la plataforma desde su notebook.
 
-* Lorena, una contadora pública de 50 años, se debe enfrentar a una cirugía y la misma demanda una necesidad de sangre. Sin embargo, debido a su tipo de sangre poco común (O-), sus familiares no pueden ser donantes compatibles.
+* Lorena, una contadora pública de 50 años, se debe enfrentar a una cirugía y la misma demanda una necesidad de sangre. Sin embargo, debido a su tipo de sangre poco común (O-), sus familiares no pueden ser donantes compatibles. Su conocimiento técnico es bajo e interactúa con la plataforma desde una aplicación móvil en su teléfono.
 
 # Escenarios de uso
 * Un individuo con una condición médica que requiere transfusión de sangre utiliza nuestro sitio web para comunicar su necesidad. En el sitio, proporciona información detallada que facilita el proceso de donación, incluyendo su tipo de factor sanguíneo, ubicación y horarios disponibles, entre otros. Cuando un usuario registrado recibe una notificación que indica que existe una persona compatible con sus características que necesita sangre, se dirige al lugar especificado y contribuye a la donación.
 
-* Una persona que siente la necesidad de participar activamente en su comunidad se inscribe en el sitio web y comparte su información como donante de sangre. Cuando otra persona requiere específicamente el tipo de sangre de este donante y cumple con los criterios compatibles, se lleva a cabo la donación correspondiente.
+* Una persona que siente la necesidad de participar activamente en su comunidad se inscribe en el sitio web y comparte su información como donante de sangre. Cuando otra persona requiere específicamente el tipo de sangre de este donante y cumple con los criterios compatibles, este recibe una notificación por correo y/o celular (de acuerdo con su configuración personal), y en caso de poder hacerlo, se lleva a cabo la donación correspondiente.
 
 * Los interesados ​​en conocer los requisitos indispensables para llevar a cabo una donación de sangre podrán acceder de manera sencilla y rápida a nuestro sitio. Aquí encontrarán información detallada sobre los criterios que deben cumplir para ser un donante elegible, incluidos aspectos como la edad, el estado de salud general, el peso mínimo, la historia médica y otros factores relevantes. Nuestra plataforma brinda  una guía completa y precisa que permite a las personas entender los pasos necesarios para contribuir a la donación de sangre y así hacer una diferencia positiva en la vida de quienes lo necesitan.
